@@ -11,7 +11,9 @@
     --color-primary: #171717;
     --color-secondary: #777777;
     --color-background: #ffffff;
-    --font-primary: Arial, sans-serif;
+
+    --font-primary: 'Manrope', sans-serif;
+    --font-secondary: 'Playfair Display', serif;
 }
 
 /* Corpo da página: */
@@ -128,7 +130,8 @@ body {
 
 /* Título principal: */
 .hero-content h1 {
-    font-size: 58px;
+    font-family: var(--font-secondary);
+    font-size: 68px;
     font-weight: 500;
     line-height: 1.1;
     margin-bottom: 20px;
