@@ -1,0 +1,47 @@
+
+/* Responsividade do banner: */
+@media (max-width: 768px) {
+
+    /* Banner principal: */
+    .hero {
+        height: 480px;
+    }
+
+    /* Imagem do banner: */
+    .hero-image {
+        object-position: 60% center;
+    }
+
+    /* Conteúdo do banner: */
+    .hero-content {
+        padding: 0 7%;
+        max-width: 100%;
+    }
+
+    /* Título principal: */
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    /* Descrição: */
+    .hero-content p {
+        font-size: 14px;
+        max-width: 300px;
+    }
+
+}
+
+/* Telas pequenas: */
+@media (max-width: 480px) {
+
+    /* Banner principal: */
+    .hero {
+        height: 420px;
+    }
+
+    /* Título principal: */
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+}
