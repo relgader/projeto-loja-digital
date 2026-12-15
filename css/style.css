@@ -1,0 +1,86 @@
+
+/* Configurações gerais: */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variáveis: */
+:root {
+    --color-primary: #171717;
+    --color-secondary: #777777;
+    --color-background: #ffffff;
+    --font-primary: Arial, sans-serif;
+}
+
+/* Corpo da página: */
+body {
+    font-family: var(--font-primary);
+    background-color: var(--color-background);
+    color: var(--color-primary);
+}
+
+/* Cabeçalho: */
+.header {
+    width: 100%;
+    height: 85px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* Logo: */
+.logo a {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-decoration: none;
+    color: var(--color-primary);
+}
+
+/* Menu de navegação: */
+.navigation ul {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+}
+
+/* Links de navegação: */
+.navigation a {
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--color-primary);
+    transition: color 0.3s ease;
+}
+
+/* Efeito dos links: */
+.navigation a:hover {
+    color: var(--color-secondary);
+}
+
+/* Ações do usuário: */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+/* Botões de ação: */
+.action-button {
+    background: none;
+    border: none;
+    color: var(--color-primary);
+    font-size: 18px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+/* Efeito dos botões: */
+.action-button:hover {
+    color: var(--color-secondary);
+}
